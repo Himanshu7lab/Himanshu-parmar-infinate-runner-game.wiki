@@ -1,0 +1,2 @@
+Welcome to the Himanshu-parmar-infinate-runner-game wiki!
+i done this project in 5 days. how it is ????????????
